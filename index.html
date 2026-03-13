@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Lagrange Interpolation Visual Calculator</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="main">
+
+<h1>✨ Lagrange Interpolation Visual Calculator</h1>
+
+<div class="card">
+
+<label>X values</label>
+<input type="text" id="xValues" placeholder="Example: 1,2,4">
+
+<label>Y values</label>
+<input type="text" id="yValues" placeholder="Example: 1,4,16">
+
+<label>Find value at x</label>
+<input type="number" id="xPoint">
+
+<button onclick="calculate()">Start Calculation</button>
+
+</div>
+
+<div class="output">
+
+<h2>Final Result</h2>
+<div id="result"></div>
+
+<h2>Step Visualization</h2>
+<div id="steps"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
